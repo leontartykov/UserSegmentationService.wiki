@@ -1,0 +1,1 @@
+Ознакомиться с методами api сервиса можно [здесь](https://github.com/leontartykov/UserSegmentationService/tree/master/docs).
